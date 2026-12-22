@@ -7,6 +7,7 @@ import inspect
 from pathlib import Path
 
 from grpc_frame.grpc_client import SyncGrpcClient
+# modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
 from grpc_frame.make_pyi import generate_client_pyi
 
 
@@ -31,6 +32,18 @@ def main():
     )
 
     print("generated: {}".format(current_dir / "client.pyi"))
+
+
+    generate_client_pyi(
+        client_py=current_dir / "async_client.py",
+        client_class="AsyncImageStreamClient",
+        ctrl_py=current_dir / "image_stream_grpc_service.py",
+        ctrl_class="ImageStreamGrpcService",
+        base_py=grpc_client_file,
+        base_class="GrpcClient",
+        out_path=current_dir / "async_client.pyi",
+        ctrl_async=True,
+    )
 
 
 if __name__ == "__main__":
