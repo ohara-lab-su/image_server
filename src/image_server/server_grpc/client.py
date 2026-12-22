@@ -1,5 +1,6 @@
 """grpc_frame用同期画像クライアント。"""
 
+# modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
 from typing import Any, Dict, Iterator, Optional, Tuple
 
 import cv2
@@ -20,20 +21,17 @@ class ImageStreamClient(SyncGrpcClient):
         max_message_mb=64,
     ):
         # type: (str, int, Optional[float], Optional[Any], int) -> None
-        kwargs = {
-            "server_ip": server_ip,
-            "server_port": server_port,
-            "timeout_sec": timeout_sec,
-            "logger": logger,
-        }
-        try:
-            SyncGrpcClient.__init__(
-                self,
-                max_message_mb=max_message_mb,
-                **kwargs
-            )
-        except TypeError:
-            SyncGrpcClient.__init__(self, **kwargs)
+        max_message_bytes = int(max_message_mb) * 1024 * 1024
+        super().__init__(
+            server_ip=server_ip,
+            server_port=server_port,
+            timeout_sec=timeout_sec,
+            logger=logger,
+            grpc_options=(
+                ("grpc.max_receive_message_length", max_message_bytes),
+                ("grpc.max_send_message_length", max_message_bytes),
+            ),
+        )
 
     @staticmethod
     def decode_payload(payload):

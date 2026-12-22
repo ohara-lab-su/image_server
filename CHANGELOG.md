@@ -11,6 +11,11 @@
   DeviceProxy Factory is installed as a declared dependency.
   <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
 
+- Registered synchronous and asynchronous gRPC clients for
+  `ImageStreamDeviceClass`. Select the device by name via the shared DeviceProxy
+  and update its type hints with `install-pyi.py`.
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## v0.0.0
 
 ### Added

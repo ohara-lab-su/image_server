@@ -10,6 +10,10 @@
   DeviceProxy Factory はインストール時に依存として導入される。
   <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
 
+- `ImageStreamDeviceClass` の同期・非同期 gRPC クライアントを登録した。
+  共通 DeviceProxy から名前で選択でき、型は `install-pyi.py` で更新できる。
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## v0.0.0
 
 ### Added
