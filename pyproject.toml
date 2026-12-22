@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "image-server-kit"
 
-version = "0.0.3"
+version = "0.0.4"
 
 description = "Reusable Python template for camera-independent image acquisition and gRPC streaming, with server and viewer components."
 authors = [
@@ -14,6 +14,8 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.8"
 dependencies = [
+    # modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
+    "device-proxy-factory>=0.0.1",
     "xlogger-py",
     #
     "pyserial",
