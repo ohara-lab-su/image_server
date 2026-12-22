@@ -3,6 +3,11 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/image_server/blob/main/CHANGELOG.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/image_server/blob/main/CHANGELOG.ja.md)
 
+## v0.0.5 (2026-12-22)
+
+- Python ファイルを直接実行するときに、`python` で選ばれた Python を使う。
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## v0.0.4 (2026-12-22)
 
 - パッケージの `__version__` と `version.py` の `version()` で、

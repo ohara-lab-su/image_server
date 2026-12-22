@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "image-server-kit"
 
-version = "0.0.4"
+version = "0.0.5"
 
 description = "Reusable Python template for camera-independent image acquisition and gRPC streaming, with server and viewer components."
 authors = [
