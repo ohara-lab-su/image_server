@@ -59,3 +59,7 @@ ImageStreamGrpcService is responsible solely for image streaming.
 - AI inference servers
 - Visual inspection
 - Robot vision
+
+## Author
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
