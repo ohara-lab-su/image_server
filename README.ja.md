@@ -61,3 +61,7 @@ ImageStreamGrpcService は画像配信だけを担当します。
 - AI 推論サーバ
 - 外観検査
 - ロボットビジョン
+
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
